@@ -1,0 +1,94 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+    body{
+        background: #fde4ec;
+    }
+    header{
+        background: linear-gradient(to right,#f57ca3,#f98fb3);
+        padding: 20px 50px;
+        display:flex ;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+header nav a{
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 16px;
+}.search-box{
+        display: flex;
+        justify-content: center;
+        position: absolute;
+        right: 20px;
+        top: 55px;
+    }
+    .search-box input{
+        padding: 10px;
+        width: 250px;
+        border: 1px solid #ccc;
+        border-radius: 20px 0 0 20px;
+        outline: none;
+    }
+    .search-box button{
+        padding: 10px 15px;
+        border:none;
+        background: #000;
+        color: #fff;
+        border-radius: 0 20px 20px 0;
+        cursor: pointer;
+    }
+.product-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+    gap: 60px;
+    padding: 40px;
+}
+.product-card{
+    background: #fff;
+    padding: 50px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.product-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15));
+}
+.product-card img{
+   width: 100%;
+   height: 300px;
+   object-fit: cover;
+   border-radius: 8px;
+}
+.product-card p{
+margin: 10px 0;
+font-weight: bold;
+ color: #666;
+}
+button{
+    padding: 12px 30px;
+    background-color: #f57ca3;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.contact-section{
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 5px 20px;
+}
+
+footer{
+    background-color: #333;
+color: white;
+text-align: center;
+padding: 15px;}
